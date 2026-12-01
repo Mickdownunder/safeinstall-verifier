@@ -1,6 +1,6 @@
 {
   "name": "safeinstall-cli",
-  "version": "0.16.0",
-  "tarballUrl": "https://registry.npmjs.org/safeinstall-cli/-/safeinstall-cli-0.16.0.tgz",
-  "sha512": "875c97ae758721b5b0324ec47fe20b2b05de0f574e947d1301abb5d55b3667534ef20ea609bffdf0af7dca985e506d96503e422562f90c989e85ec67ccb1aaeb"
+  "version": "0.16.1",
+  "tarballUrl": "https://registry.npmjs.org/safeinstall-cli/-/safeinstall-cli-0.16.1.tgz",
+  "sha512": "619e059158ac0b54ebb433ec873899d109cfd80e7ac09fa7e9e94306c96b50632b056fee1518140fbc7fe02c009406ea230e4f50b1c09dc36d61062b86b39ebc"
 }
